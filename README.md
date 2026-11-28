@@ -43,6 +43,7 @@
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
 | [0198-house-robber](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0213-house-robber-ii) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0217-contains-duplicate) |
 | [0221-maximal-square](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0221-maximal-square) |
 | [0229-majority-element-ii](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0229-majority-element-ii) |
@@ -812,6 +813,7 @@
 | [0088-merge-sorted-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0274-h-index) |
@@ -883,6 +885,7 @@
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0215-kth-largest-element-in-an-array) |
 | [1917-maximum-average-pass-ratio](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/1917-maximum-average-pass-ratio) |
 | [2023-design-movie-rental-system](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/2023-design-movie-rental-system) |
 | [2429-design-a-food-rating-system](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/2429-design-a-food-rating-system) |
@@ -928,6 +931,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0169-majority-element) |
+| [0215-kth-largest-element-in-an-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0215-kth-largest-element-in-an-array) |
 | [0954-maximum-sum-circular-subarray](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0954-maximum-sum-circular-subarray) |
 ## Queue
 |  |
@@ -1247,4 +1251,8 @@
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3934-smallest-unique-subarray) |
+## Quickselect
+|  |
+| ------- |
+| [0215-kth-largest-element-in-an-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/0215-kth-largest-element-in-an-array) |
 <!---LeetCode Topics End-->
