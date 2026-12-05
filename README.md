@@ -199,6 +199,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3336-water-bottles-ii](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3336-water-bottles-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -268,6 +269,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3498-reverse-degree-of-a-string) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3518-smallest-palindromic-rearrangement-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3617-find-the-original-typed-string-i](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3617-find-the-original-typed-string-i) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
@@ -922,6 +924,7 @@
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2390-removing-stars-from-a-string](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhishek-singh-007/DSA-Revision/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
